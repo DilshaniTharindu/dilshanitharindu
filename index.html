@@ -160,10 +160,10 @@ section { position: relative; text-align: center; display: grid; justify-items: 
 .couple-wrap { position: relative; display: grid; justify-items: center; margin: 4px 0 -2px }
 .couple { display: block; height: min(58svh, 470px); width: auto; max-width: 92vw }
 .couple-lilies { position: absolute; left: 50%; bottom: -9%; width: min(118%, 400px); translate: -50% 0; pointer-events: none }
-.datebar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; width: 100%; max-width: 360px; margin-top: 10px }
-.datebar span { font-family: var(--caps); font-size: 12px; letter-spacing: .28em; color: var(--jade); padding-block: 9px; border-top: 1px solid var(--gold-soft); border-bottom: 1px solid var(--gold-soft) }
-.datebar strong { font-family: var(--display); font-weight: 500; font-size: 58px; line-height: 1; color: var(--jade); font-variant-numeric: lining-nums }
-.hero .yr { font-family: var(--caps); letter-spacing: .4em; color: var(--gold); font-size: 13px; margin: 0 }
+.datebar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; width: 100%; max-width: 390px; margin-top: 10px }
+.datebar span { font-family: var(--caps); font-weight: 600; font-size: clamp(13px, 3.9vw, 16px); letter-spacing: .22em; padding-left: .22em; color: var(--jade); padding-block: 11px; border-top: 1px solid var(--gold-soft); border-bottom: 1px solid var(--gold-soft) }
+.datebar strong { font-family: var(--display); font-weight: 500; font-size: 76px; line-height: 1; color: var(--jade); font-variant-numeric: lining-nums }
+.hero .yr { font-family: var(--caps); font-weight: 600; letter-spacing: .4em; padding-left: .4em; color: var(--gold); font-size: 19px; margin: 2px 0 0 }
 .hero .corners { position: absolute; left: -18px; right: -18px; bottom: 0; height: 0 }
 .hero .corners svg { position: absolute; bottom: 0; width: min(46%, 230px) }
 .hero .corners .bl { left: 0; transform: scaleY(-1) } .hero .corners .br { right: 0; transform: scale(-1, -1) }
@@ -196,10 +196,9 @@ section { position: relative; text-align: center; display: grid; justify-items: 
 .hl > b { font-family: var(--caps); font-weight: 600; font-size: 10px; letter-spacing: .28em; padding-left: .28em; color: var(--celadon-deep); text-transform: uppercase }
 .hl strong { font-family: var(--display); font-weight: 600; font-size: clamp(20px, 6vw, 24px); line-height: 1.25; color: var(--jade); font-variant-numeric: lining-nums }
 .hl > span { font-style: italic; font-size: 18px; color: var(--ink) }
-.poruwa { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 4px 10px; margin: 8px 0 0; padding: 7px 16px; border-radius: 999px;
-  background: linear-gradient(135deg, #fff7e2, #f4e5c0); box-shadow: inset 0 0 0 1px rgba(176,138,56,.6), 0 8px 16px -12px rgba(169,132,50,.9);
-  font-family: var(--caps); font-weight: 600; font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--jade) }
-.poruwa b { font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: 0; text-transform: none; color: #8a6a22; font-variant-numeric: lining-nums }
+.poruwa { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 2px 10px; margin: 8px 0 0;
+  font-family: var(--caps); font-weight: 600; font-size: 14.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--jade) }
+.poruwa b { font-family: var(--display); font-weight: 700; font-size: 27px; letter-spacing: 0; text-transform: none; color: #8a6a22; font-variant-numeric: lining-nums }
 .hero-when { display: grid; justify-items: center; gap: 6px; width: 100%; max-width: 330px; margin-top: 12px; padding: 14px 14px 16px; border-radius: 16px;
   background: linear-gradient(180deg, rgba(255,253,246,.94), rgba(236,245,238,.94)); box-shadow: inset 0 0 0 1px rgba(176,138,56,.45), 0 16px 30px -24px rgba(29,56,46,.6) }
 .hw-time { margin: 0; font-family: var(--display); font-weight: 600; font-size: 24px; line-height: 1.2; color: var(--jade); font-variant-numeric: lining-nums }
@@ -207,7 +206,8 @@ section { position: relative; text-align: center; display: grid; justify-items: 
 .hero-when .poruwa { margin: 2px 0 4px }
 .hw-venue { margin: 0; display: grid; justify-items: center; gap: 1px; font-style: italic; font-size: 17px; color: var(--ink) }
 .hw-venue b { font-style: normal; font-family: var(--caps); font-weight: 600; font-size: 13px; letter-spacing: .2em; padding-left: .2em; color: var(--jade); text-transform: uppercase }
-.date-line { margin: 2px 0 6px; font-family: var(--display); font-weight: 600; font-size: clamp(25px, 7.6vw, 32px); line-height: 1.2; color: var(--jade); text-wrap: balance }
+.date-line { margin: 2px 0 6px; font-family: var(--display); font-weight: 600; font-size: clamp(29px, 9vw, 40px); line-height: 1.15; color: var(--jade); text-wrap: balance }
+.hl.hl-date strong { font-size: clamp(24px, 7.4vw, 29px) }
 .venue-card { display: grid; justify-items: center; gap: 2px; width: 100%; max-width: 340px; padding: 16px 16px 18px; border-radius: 16px; text-align: center;
   background: linear-gradient(180deg, rgba(255,253,246,.95), rgba(236,245,238,.95)); box-shadow: inset 0 0 0 1px rgba(176,138,56,.5), 0 16px 30px -24px rgba(29,56,46,.6) }
 .venue-card > b { font-family: var(--caps); font-weight: 600; font-size: 10px; letter-spacing: .28em; padding-left: .28em; color: var(--celadon-deep); text-transform: uppercase }
@@ -330,21 +330,14 @@ html { touch-action: pan-y pinch-zoom }
 .lamp-note { min-height: 2.6em; font-style: italic; color: var(--jade); font-size: 20px; margin: 0; max-width: 30ch; text-wrap: pretty; opacity: 0; translate: 0 8px; transition: opacity .9s ease, translate .9s ease }
 .lamp-note.on { opacity: 1; translate: 0 0 }
 
-/* ---- share sheet: send a personal invitation ---- */
-.sheet { position: fixed; inset: 0; z-index: 70; display: grid; align-items: end; justify-items: center; background: rgba(29,56,46,.32); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); animation: fadeIn .3s ease }
-.sheet-card { position: relative; width: min(100%, 460px); background-color: var(--cream); background-image: var(--grain); border-radius: 22px 22px 0 0; padding: 26px 22px calc(env(safe-area-inset-bottom, 0px) + 22px); display: grid; gap: 12px; justify-items: center; text-align: center; box-shadow: 0 -18px 50px -30px rgba(29,56,46,.8), inset 0 0 0 1px rgba(176,138,56,.35); animation: sheetUp .45s cubic-bezier(.2,.9,.25,1) }
-@media (min-width: 620px) { .sheet { align-items: center } .sheet-card { border-radius: 22px; padding-bottom: 26px } }
+/* ---- reply form fields ---- */
 @keyframes sheetUp { from { translate: 0 40px; opacity: 0 } to { translate: 0 0; opacity: 1 } }
 @keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }
-.sheet-x { position: absolute; right: 10px; top: 8px; width: 40px; height: 40px; border: 0; background: none; font-size: 26px; line-height: 1; color: var(--muted); cursor: pointer; border-radius: 50% }
-.sheet-h { font-family: var(--script); font-weight: 400; font-size: 40px; line-height: 1.1; color: var(--jade); margin: -4px 0 0 }
 .field { display: grid; gap: 6px; width: 100%; text-align: left }
 .field span { font-family: var(--caps); font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted) }
 .field input { font: inherit; font-size: 19px; color: var(--ink); width: 100%; padding: 12px 16px; border-radius: 14px; border: 1px solid rgba(176,138,56,.5); background: #fff; outline: none }
 .field input:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(214,188,118,.35) }
 .sheet-hint { margin: 0; font-size: 16px; font-style: italic; color: var(--muted); max-width: 34ch }
-.sheet-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center }
-.sheet-actions .btn { padding: 12px 20px }
 .btn.wa { background: linear-gradient(135deg, #2f9e62, #1f7a4b); color: #fff; border-color: #1f7a4b }
 
 
@@ -362,6 +355,7 @@ html { touch-action: pan-y pinch-zoom }
 .stepper button:disabled { color: rgba(43,85,69,.3); cursor: default }
 .stepper output { text-align: center; font-family: var(--display); font-weight: 600; font-size: 24px; color: var(--jade); font-variant-numeric: lining-nums }
 .rsvp-more .btn { justify-self: center; margin-top: 2px }
+#rsvpSubmit:disabled { opacity: .78; cursor: default }
 .rsvp-more .sheet-hint { text-align: center; justify-self: center; font-size: 15px }
 
 /* ---- light the lamp: a clean shadow under the foot and lilies laid before it ---- */
@@ -372,7 +366,8 @@ html { touch-action: pan-y pinch-zoom }
 
 /* small phones: a little more room inside the cards so the Poruwa time stays on one line */
 @media (max-width: 380px) {
-  .poruwa { letter-spacing: .12em; padding: 7px 12px; gap: 4px 8px } .poruwa b { font-size: 18px }
+  .poruwa { font-size: 13px; letter-spacing: .1em; gap: 2px 8px } .poruwa b { font-size: 24px }
+  .datebar strong { font-size: 66px }
   .frame { padding-left: 14px; padding-right: 14px } .hl { padding-left: 8px; padding-right: 8px }
 }
 
@@ -447,7 +442,7 @@ html { touch-action: pan-y pinch-zoom }
       <div class="bw br" aria-hidden="true"><img src="assets/lily_corner_br.webp" data-img="cbr" loading="lazy" decoding="async" alt=""></div>
       <p class="eyebrow ln">Celebrate with us</p>
       <h2 class="script-h ln">The Ceremony</h2>
-      <div class="hl ln"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path class="ic" pathLength="1" d="M6 9h22v19H6zM6 14h22M12 5v6M22 5v6"/><path class="ic" pathLength="1" style="--d:.4s" d="M12 19h2M16 19h2M20 19h2M12 23h2M16 23h2"/></svg><b>Date</b><strong>Thursday, 28 January 2027</strong></div>
+      <div class="hl hl-date ln"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path class="ic" pathLength="1" d="M6 9h22v19H6zM6 14h22M12 5v6M22 5v6"/><path class="ic" pathLength="1" style="--d:.4s" d="M12 19h2M16 19h2M20 19h2M12 23h2M16 23h2"/></svg><b>Date</b><strong>Thursday<br>28 January 2027</strong></div>
       <div class="hl ln"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle class="ic" pathLength="1" cx="17" cy="17" r="11.5"/><path class="ic" pathLength="1" style="--d:.5s" d="M17 10v7l5 3"/></svg><b>Time</b><strong>8:30 a.m. &ndash; 3:30 p.m.</strong><p class="poruwa">Poruwa Ceremony <b>10:30 a.m.</b></p></div>
       <div class="hl ln"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path class="ic" pathLength="1" d="M17 30s-9-8.5-9-15a9 9 0 0 1 18 0c0 6.5-9 15-9 15z"/><circle class="ic" pathLength="1" style="--d:.5s" cx="17" cy="15" r="3.2"/></svg><b>Venue</b><strong>Lotus Ballroom</strong><span>Asliya Golden Cassandra</span></div>
       <div class="hl ln" id="dressRow" hidden><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path class="ic" pathLength="1" d="M12 5l5 4 5-4 7 5-4 5v14H9V15l-4-5z"/></svg><b>Dress code</b><strong id="dressCode"></strong></div>
@@ -492,6 +487,7 @@ html { touch-action: pan-y pinch-zoom }
       <div class="field" id="countField"><span id="countLabel">How many of you will come?</span>
         <div class="stepper" role="group" aria-labelledby="countLabel"><button type="button" id="cMinus" aria-label="One fewer">&minus;</button><output id="cOut" aria-live="polite">1</output><button type="button" id="cPlus" aria-label="One more">+</button></div></div>
       <label class="field"><span>A wish for Dilshani &amp; Tharindu (optional)</span><textarea id="rsvpWish" rows="3" maxlength="400" placeholder="Your blessings and wishes"></textarea></label>
+      <button class="btn solid" id="rsvpSubmit" type="button" hidden><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 1.5 7.2 8.8M14.5 1.5 10 14.5l-2.8-5.7L1.5 6z"/></svg><span id="rsvpSubmitLabel">Send my reply</span></button>
       <a class="btn wa" id="rsvpSend" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="16" height="16"><path d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9z"/></svg>Send my reply</a>
       <p class="sheet-hint" id="rsvpHint">Opens WhatsApp with your reply written out &ndash; choose Dilshani or Tharindu and tap send.</p>
     </div>
@@ -522,7 +518,6 @@ html { touch-action: pan-y pinch-zoom }
     <p class="lede ln">Thank you for being part of our special day.</p>
     <p class="yr ln" style="font-family:var(--caps);letter-spacing:.4em;color:var(--gold);font-size:13px;margin:0">28 · 01 · 2027</p>
     <div class="actions ln">
-      <button class="btn gold" id="shareBtn" type="button" hidden><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="3.5" r="2"/><circle cx="4" cy="8" r="2"/><circle cx="12" cy="12.5" r="2"/><path d="M5.8 7 10.2 4.5M5.8 9l4.4 2.5"/></svg>Share Invitation</button>
       <a class="btn" id="saveCard" download="Dilshani-Tharindu-Invitation.jpg"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg>Save the Card</a>
     </div>
     <div class="actions ln">
@@ -535,21 +530,6 @@ html { touch-action: pan-y pinch-zoom }
 </main>
 </div>
 
-<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
-  <div class="sheet-card">
-    <button class="sheet-x" id="sheetX" type="button" aria-label="Close">&times;</button>
-    <p class="eyebrow" id="sheetTitle">Share the invitation</p>
-    <h3 class="sheet-h">Make it personal</h3>
-    <label class="field"><span>Guest&rsquo;s name (optional)</span><input id="guestName" type="text" maxlength="48" placeholder="e.g. Nimal &amp; family" autocomplete="off" enterkeyhint="done"></label>
-    <p class="sheet-hint">They&rsquo;ll find their name on the envelope and a greeting written just for them inside.</p>
-    <div class="sheet-actions">
-      <a class="btn wa" id="waShare" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="16" height="16"><path d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1z"/></svg>WhatsApp</a>
-      <button class="btn" id="copyLink" type="button">Copy link</button>
-      <button class="btn" id="moreShare" type="button" hidden>More&hellip;</button>
-    </div>
-    <button class="linkish" id="previewGuest" type="button">Preview their greeting here</button>
-  </div>
-</div>
 <canvas id="petalsFx" aria-hidden="true"></canvas>
 <div class="toast" id="toast" role="status"></div>
 <button id="musicBtn" type="button" aria-label="Pause music" hidden><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button>
@@ -566,6 +546,7 @@ html { touch-action: pan-y pinch-zoom }
     hall: 'Lotus Ballroom',
     venue: 'Asliya Golden Cassandra',
     address: 'Dambokka – Katupitiya Road (B87)',
+    rsvpSheet: '',               // the RSVP sheet's web-app link (https://script.google.com/macros/s/…/exec) – replies are then saved straight into the Google Sheet
     rsvpPhone: '',               // e.g. '+94771234567' – replies then go straight to this WhatsApp number
     dressCode: '',               // e.g. 'Traditional / formal'
     contacts: [],                // e.g. [{ name: 'Dilshani', phone: '+94771234567' }]
@@ -645,39 +626,6 @@ html { touch-action: pan-y pinch-zoom }
     const rn = $('#rsvpName'); if (rn && GUEST && !rn.value) rn.value = GUEST;
     if (typeof showReply === 'function' && store.get('dt-reply')) showReply(store.get('dt-reply'));
     if (typeof lampNote === 'function' && lampLitAll()) lampNote(true);
-  }
-
-  const BASE = WEDDING.shareUrl || ((() => { try { return window.top === window.self } catch (e) { return false } })() && /^https?:/.test(location.href) ? location.href.split(/[?#]/)[0] : '');
-  const inviteLink = name => BASE + (name ? '?to=' + encodeURIComponent(name) : '');
-  const inviteText = name => (name ? 'Dear ' + name + ', you' : 'You') + ' are warmly invited to the wedding of Dilshani & Tharindu – Thursday, 28 January 2027, 8:30 a.m. – 3:30 p.m. (Poruwa ceremony at 10:30 a.m.), Lotus Ballroom, Asliya Golden Cassandra. Open your invitation: ';
-  if (BASE) {
-    const sheet = $('#sheet'), gn = $('#guestName');
-    const sync = () => { const n = gn.value.replace(/\s+/g, ' ').trim(); $('#waShare').href = 'https://wa.me/?text=' + encodeURIComponent(inviteText(n) + inviteLink(n)); };
-    const openSheet = () => { sheet.hidden = false; sync(); setTimeout(() => { try { gn.focus({ preventScroll: true }) } catch (e) {} }, 350); };
-    const closeSheet = () => { sheet.hidden = true; $('#shareBtn').focus({ preventScroll: true }); };
-    $('#shareBtn').hidden = false;
-    $('#shareBtn').addEventListener('click', openSheet);
-    $('#sheetX').addEventListener('click', closeSheet);
-    sheet.addEventListener('click', e => { if (e.target === sheet) closeSheet(); });
-    addEventListener('keydown', e => { if (e.key === 'Escape' && !sheet.hidden) closeSheet(); });
-    gn.addEventListener('input', sync);
-    gn.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); gn.blur(); } });
-    $('#copyLink').addEventListener('click', async () => {
-      const n = gn.value.trim(), url = inviteLink(n);
-      try { await navigator.clipboard.writeText(url); toast(n ? 'Personal link for ' + n + ' copied' : 'Invitation link copied'); } catch (e) { toast(url); }
-    });
-    if (navigator.share) {
-      $('#moreShare').hidden = false;
-      $('#moreShare').addEventListener('click', async () => {
-        const n = gn.value.trim();
-        try { await navigator.share({ title: 'Dilshani & Tharindu', text: inviteText(n), url: inviteLink(n) }); } catch (e) {}
-      });
-    }
-    $('#previewGuest').addEventListener('click', () => {
-      const n = gn.value.trim(); if (!n) { gn.focus(); toast('Type a name first'); return; }
-      applyGuest(n); closeSheet(); toast('This is how ' + n + ' will be greeted');
-      setTimeout(() => $('#top').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }), 150);
-    });
   }
 
   /* ---------------- calendar file for Apple / Outlook ---------------- */
@@ -805,6 +753,12 @@ html { touch-action: pan-y pinch-zoom }
     if (w) t += '\n\n' + w;
     return t;
   }
+  /* with the RSVP sheet connected, a reply is saved straight into the couple's Google Sheet; a changed reply from the
+     same phone updates its own row (RID). Without it, or if the sheet can't be reached, WhatsApp carries the reply. */
+  const SHEET_URL = /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test((WEDDING.rsvpSheet || '').trim()) ? WEDDING.rsvpSheet.trim() : '';
+  let RID = store.get('dt-rid'); if (!RID) { RID = Date.now().toString(36) + Math.random().toString(36).slice(2, 8); store.set('dt-rid', RID); }
+  const S = { sending: false, failed: false };
+  const sig = v => [v, rName.value.replace(/\s+/g, ' ').trim(), v === 'yes' ? R.count : 0, rWish.value.trim()].join('|');
   function syncRsvp() {
     const v = store.get('dt-reply'), more = $('#rsvpMore');
     more.hidden = !v; if (!v) return;
@@ -812,8 +766,33 @@ html { touch-action: pan-y pinch-zoom }
     $('#cOut').textContent = R.count; $('#cMinus').disabled = R.count <= 1; $('#cPlus').disabled = R.count >= 10;
     const num = (WEDDING.rsvpPhone || '').replace(/[^\d]/g, '');
     $('#rsvpSend').href = 'https://wa.me/' + num + '?text=' + encodeURIComponent(rsvpText(v));
+    if (SHEET_URL) {
+      const last = store.get('dt-sent'), sent = last === sig(v), btn = $('#rsvpSubmit');
+      btn.hidden = false; btn.disabled = S.sending || sent;
+      $('#rsvpSubmitLabel').textContent = S.sending ? 'Sending…' : sent ? 'Reply sent' : last ? 'Send my updated reply' : 'Send my reply';
+      $('#rsvpSend').hidden = !S.failed;
+      $('#rsvpHint').textContent = S.failed ? 'We couldn’t reach the reply list just now – please try again, or send it on WhatsApp instead.'
+        : sent ? 'Dilshani & Tharindu have your reply. Change anything above to update it.' : 'Your reply goes straight to Dilshani & Tharindu.';
+      return;
+    }
     $('#rsvpHint').textContent = num ? 'Opens WhatsApp with your reply written out – just tap send.' : 'Opens WhatsApp with your reply written out – choose Dilshani or Tharindu and tap send.';
   }
+  $('#rsvpSubmit').addEventListener('click', async () => {
+    const v = store.get('dt-reply'); if (!v || S.sending || !SHEET_URL) return;
+    const name = rName.value.replace(/\s+/g, ' ').trim();
+    if (!name) { rName.focus(); toast('Please add your name first'); return; }
+    S.sending = true; S.failed = false; syncRsvp();
+    const ac = 'AbortController' in window ? new AbortController() : null, timer = ac && setTimeout(() => ac.abort(), 15000);
+    try {
+      // a simple form post: Google's web app records it; the page can't read the answer back (no-cors), so a network failure is the only error
+      await fetch(SHEET_URL, { method: 'POST', mode: 'no-cors', signal: ac ? ac.signal : undefined,
+        body: new URLSearchParams({ id: RID, reply: v, name, guests: String(v === 'yes' ? R.count : 0), wish: rWish.value.trim(), to: GUEST, website: '' }) });
+      store.set('dt-sent', sig(v));
+      const r = $('#rsvpSubmit').getBoundingClientRect(); burst(r.left + r.width / 2, r.top, 18, 260, 300, [PA, PB, GLINT, PC], 1.6); buzz([10, 40, 10]);
+      toast('Thank you – your reply has been sent');
+    } catch (e) { S.failed = true; }
+    clearTimeout(timer); S.sending = false; syncRsvp();
+  });
   $('#cMinus').addEventListener('click', () => { R.count = Math.max(1, R.count - 1); store.set('dt-count', R.count); syncRsvp(); buzz(6); });
   $('#cPlus').addEventListener('click', () => { R.count = Math.min(10, R.count + 1); store.set('dt-count', R.count); syncRsvp(); buzz(6); });
   rName.addEventListener('input', () => { store.set('dt-name', rName.value.trim()); syncRsvp(); });
