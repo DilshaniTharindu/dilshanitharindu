@@ -858,7 +858,7 @@ html { touch-action: pan-y pinch-zoom }
     const now = performance.now();
     order.forEach((w, j) => setTimeout(() => {
       w.lit = true; w.t = performance.now(); setLitLevel(); buzz(8);
-      if (lampLitAll()) { store.set('dt-lamp2', '1'); setTimeout(() => { lampNote(true); chime(); const r = lampStage.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height * .3, 26, 300, 330, [GLINT, GLINT, PA, PB, GLINT], 1.9); }, 450); }
+      if (lampLitAll()) { setTimeout(() => { lampNote(true); chime(); const r = lampStage.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height * .3, 26, 300, 330, [GLINT, GLINT, PA, PB, GLINT], 1.9); }, 450); }
       runLamp();
     }, reduce ? 0 : j * 210));
     $('#lampTip').hidden = true;
@@ -907,7 +907,7 @@ html { touch-action: pan-y pinch-zoom }
     const r = lampStage.getBoundingClientRect();
     ignite({ u: (e.clientX - r.left) / r.width, v: (e.clientY - r.top) / r.height });
   });
-  if (store.get('dt-lamp2')) { wicks.forEach(w => { w.lit = true; w.t = -1e6; }); setLitLevel(); lampNote(true); }
+  store.del('dt-lamp2');   // the lamp starts unlit on every visit, so it can be lit again each time the invitation is opened
 
   /* ---------------- depth: florals drift with the pointer or the tilt of the phone; the ceremony card catches the light ---------------- */
   (() => {
